@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-10-12T22:14:41",
+  "last_updated": "2026-12-12T16:52:50",
   "html": {
     "https://web.archive.org/web/20260807125927if_/https://twitter.com/sakita_1221/status/2085712427099021597": {
       "status": "done",
@@ -1120,13 +1120,13 @@
       "last_updated": "2026-08-26T17:20:11"
     },
     "https://pbs.twimg.com/media/HQUaKsmWsAAOxUc.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260822103444_twitter_com_sakita_1221_status_2091111825031201056.json"
       ],
-      "last_updated": "2026-10-12T22:13:36",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260822103444/https://pbs.twimg.com/media/HQUaKsmWsAAOxUc.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257f0e37d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 10
+      "last_updated": "2026-12-12T16:52:10",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260822103444/https://pbs.twimg.com/media/HQUaKsmWsAAOxUc.jpg",
+      "miss_count": 11
     },
     "https://pbs.twimg.com/media/HQUF2yJWoAAz-vj.jpg": {
       "status": "done",
@@ -1295,9 +1295,9 @@
         "20260909113315_twitter_com_sakita_1221_status_2097649530405847535.json",
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:40",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113315/https://pbs.twimg.com/media/HRxZIBWbEAAA9hr.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d934290>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-12T16:52:31",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113315/https://pbs.twimg.com/media/HRxZIBWbEAAA9hr.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 9
     },
     "https://pbs.twimg.com/media/HRxZIBUboAAbl3p.jpg": {
       "status": "failed",
@@ -1305,45 +1305,45 @@
         "20260909113315_twitter_com_sakita_1221_status_2097649530405847535.json",
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:43",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113315/https://pbs.twimg.com/media/HRxZIBUboAAbl3p.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d960aa0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 6
+      "last_updated": "2026-12-12T16:52:33",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113315/https://pbs.twimg.com/media/HRxZIBUboAAbl3p.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 9
     },
     "https://pbs.twimg.com/media/HRxZ7XNbMAAhwfh.jpg": {
       "status": "failed_all",
       "referenced_by": [
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:12",
+      "last_updated": "2026-12-12T16:52:13",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260909113645/https://pbs.twimg.com/media/HRxZ7XNbMAAhwfh.jpg",
-      "miss_count": 3
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HRxZ7XCaUAAiFzj.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:47",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7XCaUAAiFzj.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d936bd0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:36",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7XCaUAAiFzj.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HRxZ7XHbwAAsNvA.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:51",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7XHbwAAsNvA.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d961d30>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:39",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7XHbwAAsNvA.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HRxZ7W-aMAEIXs9.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json"
       ],
-      "last_updated": "2026-10-12T22:13:55",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7W-aMAEIXs9.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d9345c0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:41",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260909113645/https://pbs.twimg.com/media/HRxZ7W-aMAEIXs9.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HRvNR6ObYAAxm03.jpg": {
       "status": "done",
@@ -1360,31 +1360,31 @@
       "last_updated": "2026-09-21T19:05:42"
     },
     "https://pbs.twimg.com/media/HR63vDma0AAx_CJ.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260911100424_twitter_com_sakita_1221_status_2098351948558999907.json"
       ],
-      "last_updated": "2026-10-12T22:13:59",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260911100424/https://pbs.twimg.com/media/HR63vDma0AAx_CJ.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257f0e1ca0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:11",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260911100424/https://pbs.twimg.com/media/HR63vDma0AAx_CJ.jpg",
+      "miss_count": 5
     },
     "https://pbs.twimg.com/media/HR63vDybEAAsXlz.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260911100424_twitter_com_sakita_1221_status_2098351948558999907.json"
       ],
-      "last_updated": "2026-10-12T22:14:03",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260911100424/https://pbs.twimg.com/media/HR63vDybEAAsXlz.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d993020>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:44",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260911100424/https://pbs.twimg.com/media/HR63vDybEAAsXlz.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HR63vDkbMAAg8fc.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260911100424_twitter_com_sakita_1221_status_2098351948558999907.json"
       ],
-      "last_updated": "2026-10-12T22:14:07",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260911100424/https://pbs.twimg.com/media/HR63vDkbMAAg8fc.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d935b20>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:48",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260911100424/https://pbs.twimg.com/media/HR63vDkbMAAg8fc.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HR_BKyjbcAA9Ln0.jpg": {
       "status": "done",
@@ -1405,18 +1405,18 @@
       "referenced_by": [
         "20260914162945_twitter_com_sakita_1221_status_2099536087937077389.json"
       ],
-      "last_updated": "2026-10-12T22:13:12",
+      "last_updated": "2026-12-12T16:52:10",
       "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260914162945/https://pbs.twimg.com/media/HSMM8HxaUAIv97k.jpg",
-      "miss_count": 3
+      "miss_count": 4
     },
     "https://pbs.twimg.com/media/HSMM8HubwAAFkDH.jpg": {
       "status": "failed",
       "referenced_by": [
         "20260914162945_twitter_com_sakita_1221_status_2099536087937077389.json"
       ],
-      "last_updated": "2026-10-12T22:14:11",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260914162945/https://pbs.twimg.com/media/HSMM8HubwAAFkDH.jpg (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f257d9925d0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:50",
+      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260914162945/https://pbs.twimg.com/media/HSMM8HubwAAFkDH.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "miss_count": 6
     },
     "https://pbs.twimg.com/media/HSMGJIwa8AA5Wr1.jpg": {
       "status": "done",
@@ -4009,7 +4009,7 @@
       "last_updated": "2026-08-26T17:21:19"
     },
     "20260822103444_twitter_com_sakita_1221_status_2091111825031201056.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HQUaKsmWsAAOxUc.jpg"
@@ -4020,7 +4020,7 @@
           "https://pbs.twimg.com/profile_images/2090523728513777664/ZtsMeI9F_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T22:14:26",
+      "last_updated": "2026-12-12T16:52:10",
       "miss_count": 8
     },
     "20260822120455_twitter_com_sakita_1221_status_2091134519713972599.json": {
@@ -4675,8 +4675,8 @@
           "https://pbs.twimg.com/profile_images/2085104120835493888/nNsETNC0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T22:14:26",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:15",
+      "miss_count": 5
     },
     "20260909113645_twitter_com_sakita_1221_status_2097650414074384423.json": {
       "status": "failed",
@@ -4694,8 +4694,8 @@
           "https://pbs.twimg.com/profile_images/2085104120835493888/nNsETNC0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T22:14:26",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:28",
+      "miss_count": 5
     },
     "20260909113654_twitter_com_sakita_1221_status_2097650450430677251.json": {
       "status": "done",
@@ -4886,8 +4886,8 @@
           "https://pbs.twimg.com/profile_images/2094110022431395840/Y2aNdheE_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T22:14:26",
-      "miss_count": 2
+      "last_updated": "2026-12-12T16:52:18",
+      "miss_count": 3
     },
     "20260911104000_twitter_com_sakita_1221_status_2098360908217225350.json": {
       "status": "done",
@@ -4940,8 +4940,8 @@
           "https://pbs.twimg.com/profile_images/2085104120835493888/nNsETNC0_normal.jpg"
         ]
       },
-      "last_updated": "2026-10-12T22:14:26",
-      "miss_count": 4
+      "last_updated": "2026-12-12T16:52:14",
+      "miss_count": 5
     },
     "20260914163023_twitter_com_sakita_1221_status_2099536245563216173.json": {
       "status": "done",
